@@ -3,3 +3,4 @@ pydantic
 pymongo
 typing
 python-dotenv
+uvicorn
